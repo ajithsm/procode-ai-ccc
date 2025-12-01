@@ -1,0 +1,21 @@
+/* Hide scrollbars globally for textareas */
+textarea::-webkit-scrollbar {
+    display: none;
+}
+
+textarea {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Ensure glassmorphism effect works properly */
+.glass-effect {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+.dark .glass-effect {
+    background: rgba(30, 30, 30, 0.8);
+}
+

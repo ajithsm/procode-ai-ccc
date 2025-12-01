@@ -1,0 +1,5 @@
+{
+  "name": "SAP AI Assistant",
+  "description": "An AI-powered chatbot for SAP developers and consultants. It supports multi-turn conversations, file uploads (TXT, PDF, DOCX, XLSX), and rich text formatting for code and other content, helping users with SAP-related queries.",
+  "requestFramePermissions": []
+}

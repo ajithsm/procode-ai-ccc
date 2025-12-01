@@ -1,0 +1,29 @@
++-- components
+¦   +-- Icons.tsx
+¦   +-- MarkdownRenderer.tsx
+¦   +-- Sidebar.tsx
++-- public
+¦   +-- pro-p-logo.jpg
++-- services
+¦   +-- fileParser.ts
+¦   +-- geminiService.ts
+¦   +-- utils.ts
++-- types
+¦   +-- clean-core.ts
++-- .env.local
++-- .gitignore
++-- App.tsx
++-- constants copy.ts
++-- constants.ts
++-- index.css
++-- index.html
++-- index.tsx
++-- metadata.json
++-- package-lock.json
++-- package.json
++-- pro-p-logo.jpg
++-- project-structure.txt
++-- README.md
++-- tsconfig.json
++-- types.ts
++-- vite.config.ts

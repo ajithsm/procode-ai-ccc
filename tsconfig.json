@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+
+    "jsx": "react-jsx",
+
+    /** 👇 FIX — Load React's JSX types properly */
+    "types": ["node", "react", "react-dom"],
+    "typeRoots": ["./node_modules/@types"],
+
+    /** Paths */
+    "paths": {
+      "@/*": ["./*"]
+    }
+  }
+}

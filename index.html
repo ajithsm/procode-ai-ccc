@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProCode CC Checker</title>
+    <link rel="icon" type="image/jpeg" href="/pro-p-logo.jpg" />
+    <!-- Google Fonts - Momo Trust Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts - Barlow -->
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              'momo': ['Momo Trust Display', 'sans-serif'],
+              'barlow': ['Barlow', 'sans-serif'],
+            },
+            colors: {
+              // Light theme - ProCode AI colors
+              'primary': '#EA7024', // Orange
+              'primary-alt': '#00A2B8', // Cyan
+              'primary-dark': '#004068', // Dark Blue
+              'primary-teal': '#00A28F', // Teal
+              'primary-navy': '#034D73', // Navy
+              'background': '#F0F2F5',
+              'foreground': '#FFFFFF',
+              'text-primary': '#1D2D3E',
+              'text-secondary': '#6C757D',
+              'border': '#DEE2E6',
+              'accent': '#FFF4ED', // Light orange tint
+              // Dark theme
+              'dark-primary': '#EA7024', // Orange
+              'dark-primary-alt': '#00A2B8', // Cyan
+              'dark-primary-dark': '#004068', // Dark Blue
+              'dark-primary-teal': '#00A28F', // Teal
+              'dark-primary-navy': '#034D73', // Navy
+              'dark-background': '#121212',
+              'dark-foreground': '#1E1E1E',
+              'dark-text-primary': '#EAEAEA',
+              'dark-text-secondary': '#A0AEC0',
+              'dark-border': '#333333',
+              'dark-accent': '#2D1F0F', // Dark orange tint
+            }
+          }
+        }
+      }
+    </script>
+    <!-- File parsing libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script>
+        if (typeof pdfjsLib !== 'undefined') {
+            pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js`;
+        }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.2.0",
+    "react-dom": "https://esm.sh/react-dom@18.2.0",
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "@langchain/core/prompts": "https://esm.sh/@langchain/core@0.2.16/prompts",
+    "@langchain/core/output_parsers": "https://esm.sh/@langchain/core@0.2.16/output_parsers",
+    "@langchain/core/language_models/chat_models": "https://esm.sh/@langchain/core@0.2.16/language_models/chat_models",
+    "@langchain/google-genai": "https://esm.sh/@langchain/google-genai@0.1.3",
+    "@langchain/openai": "https://esm.sh/@langchain/openai@0.2.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@langchain/core/": "https://aistudiocdn.com/@langchain/core@^1.0.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="h-full bg-background dark:bg-dark-background font-momo">
+    <div id="root" class="h-full"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
